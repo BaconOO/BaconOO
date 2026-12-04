@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>《孔乙己》——從人物悲劇看見社會冷漠</title>
+  <style>
+    :root{--ink:#3b241b;--brown:#6b3e2e;--red:#8e3030;--cream:#f6edd9;--paper:#fffaf0;--line:#d7b98e;--gold:#c58b49;}
+    *{box-sizing:border-box} body{margin:0;color:var(--ink);font-family:Georgia,"Noto Serif TC","PMingLiU",serif;background:#2d1914;line-height:1.7}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#fff 0.7px,transparent .8px),radial-gradient(#7b4c35 .7px,transparent .8px);background-size:19px 19px,27px 27px;background-position:0 0,8px 11px}
+    .shell{max-width:960px;margin:auto;min-height:100vh;padding:18px 14px 34px}.topbar{color:#f8e9c9;display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px;font-size:.92rem}.brand{font-weight:700;letter-spacing:.08em}.progress{height:9px;background:#5a3428;border-radius:9px;overflow:hidden;margin:0 0 18px}.progress i{display:block;height:100%;width:0;background:var(--gold);transition:.3s}
+    main{background:var(--paper);border:2px solid #b88755;box-shadow:0 14px 35px #150b08aa;border-radius:8px;overflow:hidden}.screen{display:none;padding:clamp(24px,5vw,54px)}.screen.active{display:block}.hero{text-align:center;padding-top:clamp(44px,9vw,96px);padding-bottom:clamp(44px,9vw,96px)}.seal{font-size:3.4rem;filter:sepia(.4)}h1{font-size:clamp(2rem,6vw,4.2rem);line-height:1.18;margin:14px 0 12px;color:var(--red)}h2{font-size:clamp(1.55rem,4vw,2.35rem);color:var(--red);line-height:1.3;margin:0 0 16px}h3{color:var(--brown);margin-top:0}.lead{font-size:1.1rem;max-width:650px;margin:0 auto 24px}.quote{border-left:4px solid var(--gold);padding:9px 16px;margin:18px 0;background:#fbf2df}.eyebrow{letter-spacing:.12em;color:#96683c;font-size:.85rem;font-weight:bold}.button-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;justify-content:center}.btn{appearance:none;border:0;border-radius:7px;padding:12px 20px;min-height:48px;background:var(--brown);color:white;font:inherit;font-weight:bold;cursor:pointer;box-shadow:0 3px 0 #402318;touch-action:manipulation}.btn:hover{background:var(--red)}.btn.secondary{background:#ead8b9;color:var(--ink);box-shadow:0 3px 0 #c29b6b}.btn:disabled{opacity:.5;cursor:not-allowed}.section-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:22px}.pill{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-size:.85rem;color:var(--red)}.question{border:1px solid var(--line);border-radius:8px;padding:20px;background:#fffdf7}.options{display:grid;gap:10px;margin-top:18px}.option{width:100%;text-align:left;border:2px solid #e0c9a5;border-radius:7px;padding:12px 14px;background:#fffaf0;color:var(--ink);font:inherit;cursor:pointer;min-height:50px;touch-action:manipulation}.option:hover,.option:focus{border-color:var(--gold);background:#fdf0d8}.option.selected{border-color:var(--brown);background:#f2dec0}.feedback{margin-top:16px;padding:13px 15px;border-radius:7px;background:#f4e5c9;border-left:4px solid var(--gold)}.feedback.good{border-left-color:#4e7d4a;background:#e6f0df}.feedback.bad{border-left-color:var(--red);background:#f6e0d9}.score{font-size:1.25rem;color:var(--red);font-weight:bold}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.card{border:2px solid #b98755;border-radius:8px;padding:13px;background:#fffaf0;cursor:grab;min-height:76px;touch-action:none;box-shadow:0 2px 0 #dfc49d}.card.selected{outline:4px solid #ddb06c;background:#fff0cc}.card.done{opacity:.6;cursor:default}.zones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}.zone{border:2px dashed #b98755;border-radius:8px;padding:14px;min-height:145px;background:#fbf2df}.zone.over,.zone.selected-zone{background:#f5dfbb;border-color:var(--red)}.zone h3{font-size:1rem;border-bottom:1px solid var(--line);padding-bottom:5px}.placed{font-size:.9rem;padding:5px 7px;margin:5px 0;background:#fffaf0;border-radius:5px}.scenario{border-top:1px solid var(--line);padding-top:21px;margin-top:21px}.choice-result{min-height:0}.reflection{width:100%;min-height:120px;border:1px solid var(--line);border-radius:7px;padding:12px;background:#fffdf7;color:var(--ink);font:inherit}.small{font-size:.9rem;color:#705445}.footer-nav{display:flex;justify-content:space-between;gap:10px;margin-top:26px}.hidden{display:none!important}
+    @media(max-width:520px){.shell{padding:10px 8px 24px}.topbar{font-size:.78rem}.screen{padding:22px 16px}.cards,.zones{grid-template-columns:1fr}.section-head{display:block}.pill{display:inline-block;margin-top:8px}.hero{padding-top:42px;padding-bottom:42px}h1{font-size:2.15rem}.lead{font-size:1rem}.footer-nav .btn{flex:1;padding-left:9px;padding-right:9px;font-size:.9rem}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar"><span class="brand">咸亨酒店・閱讀挑戰</span><span id="stageText">序章</span></div>
+    <div class="progress" aria-label="活動進度"><i id="progressBar"></i></div>
+    <main>
+      <section id="home" class="screen active hero">
+        <div class="seal">📜</div><div class="eyebrow">高中一年級・國文・課中練習</div>
+        <h1>《孔乙己》</h1><p class="lead">從人物悲劇看見社會冷漠</p>
+        <p class="quote">「孔乙己是這樣的使人快活，可是沒有他，別人也便這麼過。」</p>
+        <p class="small">三關、約 15 分鐘。答案只暫存在此畫面，不收集任何個人資料。</p>
+        <div class="button-row"><button class="btn" data-go="quiz">開始挑戰</button></div>
+      </section>
+
+      <section id="quiz" class="screen">
+        <div class="section-head"><div><div class="eyebrow">第一關</div><h2>孔乙己知多少？</h2></div><span class="pill" id="quizCount">第 1 / 5 題</span></div>
+        <div id="quizArea"></div><div class="footer-nav"><button class="btn secondary" data-go="home">回首頁</button><button class="btn hidden" id="quizNext">下一題</button></div>
+      </section>
+
+      <section id="sort" class="screen">
+        <div class="section-head"><div><div class="eyebrow">第二關</div><h2>誰是誰？</h2></div><span class="pill" id="sortCount">已分類 0 / 8</span></div>
+        <p>把卡片拖到正確分類區。手機或平板可先點卡片，再點分類區。</p>
+        <div class="cards" id="cardBank"></div><div class="zones" id="zones"></div><div id="sortFeedback" class="feedback hidden"></div>
+        <div class="footer-nav"><button class="btn secondary" data-go="quiz">上一關</button><button class="btn hidden" id="sortNext">進入第三關</button></div>
+      </section>
+
+      <section id="scenario" class="screen">
+        <div class="section-head"><div><div class="eyebrow">第三關</div><h2>如果你在咸亨酒店</h2></div><span class="pill" id="scenarioCount">情境 1 / 3</span></div>
+        <div id="scenarioArea"></div><div class="footer-nav"><button class="btn secondary" data-go="sort">上一關</button><button class="btn hidden" id="scenarioNext">下一題</button></div>
+      </section>
+
+      <section id="finish" class="screen hero"><div class="seal">🏮</div><div class="eyebrow">閱讀完成</div><h2>你已走過孔乙己的悲劇現場</h2><p id="finalScore" class="score"></p><p class="quote">如果孔乙己生活在現代社會，他還可能遭遇類似的處境嗎？</p><textarea class="reflection" id="reflection" placeholder="寫下你的想法（不記名，只暫存在目前畫面）"></textarea><div class="button-row"><button class="btn" id="restart">重新開始</button></div></section>
+    </main>
+  </div>
+  <script>
+    (()=>{
+      const quiz=[
+        ['孔乙己主要活動的場所是哪裡？',['咸亨酒店','茶館','私塾','當鋪'],0,'咸亨酒店是故事主要場景，也是觀察人物及社會百態的重要場所。'],
+        ['孔乙己最明顯的外在特徵是什麼？',['衣著華麗','穿著長衫卻站著喝酒','經常穿著短衣','身穿官服'],1,'長衫與站著喝酒形成矛盾，呈現孔乙己特殊而尷尬的社會處境。'],
+        ['孔乙己最常使用什麼方式證明自己的學問？',['寫文章','教導孩童','賣弄茴字的寫法','參加科舉考試'],2,'孔乙己曾向孩子們展示茴字的不同寫法，呈現其對讀書人身分的執著。'],
+        ['孔乙己遭到丁舉人毒打的主要原因是什麼？',['偷竊書籍','欠酒店酒錢','偷竊丁家的東西','與掌櫃發生爭執'],2,'孔乙己因偷竊丁家財物遭到毒打，呈現人物悲劇及社會階級的不平等。'],
+        ['小說中其他酒客對孔乙己的態度主要呈現什麼現象？',['尊敬與同情','冷漠、嘲笑與看熱鬧','羨慕與崇拜','主動提供幫助'],1,'眾人將孔乙己的困境當成笑料，反映社會冷漠與看客心理。']
+      ];
+      const cards=[['穿著長衫，卻只能站著喝酒。','A'],['滿口之乎者也，說話帶有讀書人的習氣。','A'],['將孔乙己的遭遇當成笑料。','B'],['對孔乙己的困境缺乏真正的關心。','B'],['讀書人身分與經濟地位之間的落差。','C'],['科舉制度所形成的讀書人價值觀。','C'],['因偷竊遭到丁舉人毒打，腿部受傷。','D'],['最後一次出現在酒店時，已經失去行走能力。','D']];
+      const zoneNames={A:'孔乙己的人物特徵',B:'酒店眾人的社會態度',C:'社會階級與制度',D:'孔乙己的悲劇處境'};
+      const scenarios=[
+        ['眾人嘲笑孔乙己','你是咸亨酒店的一名酒客。當你看見大家嘲笑孔乙己偷竊的事情，你會怎麼做？',['跟著大家一起嘲笑。','保持沉默，當作沒看見。','不跟著嘲笑，並嘗試理解他的處境。'],'不參與嘲笑，是反思看客心理的起點。但也可以進一步思考，旁觀者是否還能採取其他行動？','酒店眾人對孔乙己的嘲弄。'],
+        ['孔乙己受傷了','你再次看見孔乙己出現在酒店，他已經無法正常行走。',['覺得他的遭遇很好笑。','覺得他的處境令人同情，卻不知道如何幫助。','主動關心他的傷勢，並思考如何提供協助。'],'這個選擇呈現從旁觀轉向關懷的可能性。小說也讓我們反思，為什麼眾人對他的苦難如此習以為常？','孔乙己最後一次到酒店喝酒的情節。'],
+        ['孔乙己為什麼會走向悲劇？','你是小說的閱讀者，請選出你認為最完整的解釋。',['因為孔乙己不夠努力。','因為孔乙己的個性與選擇，加上社會制度及周遭人的冷漠，共同造成悲劇。','因為他沒有朋友，所以注定失敗。'],'人物的個性與選擇固然值得分析，但小說也批判了科舉制度、階級差異及社會冷漠，不能將悲劇簡化為個人責任。','人物性格、社會環境與制度共同構成悲劇。']
+      ];
+      let quizIndex=0,quizScore=0,sortDone=0,selectedCard=null,scenarioIndex=0;
+      const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+      function go(id){$$('.screen').forEach(x=>x.classList.toggle('active',x.id===id));const map={home:['序章',0],quiz:['第一關',25],sort:['第二關',50],scenario:['第三關',75],finish:['完成',100]};$('#stageText').textContent=map[id][0];$('#progressBar').style.width=map[id][1]+'%';window.scrollTo({top:0,behavior:'smooth'});if(id==='quiz')renderQuiz();if(id==='sort')renderSort();if(id==='scenario')renderScenario();}
+      $$('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+      function renderQuiz(){if(quizIndex>=quiz.length){$('#quizArea').innerHTML='<div class="question"><h3>第一關完成</h3><p class="score">答對 '+quizScore+' / 5 題</p><p>你已掌握故事場景、人物特徵與看客態度。準備把這些線索放進更大的社會脈絡中吧。</p></div>';$('#quizNext').classList.remove('hidden');$('#quizNext').textContent='進入第二關';$('#quizNext').onclick=()=>go('sort');return}const q=quiz[quizIndex];$('#quizCount').textContent='第 '+(quizIndex+1)+' / 5 題';$('#quizNext').classList.add('hidden');$('#quizArea').innerHTML='<div class="question"><h3>'+q[0]+'</h3><div class="options">'+q[1].map((x,i)=>'<button class="option" data-answer="'+i+'">'+String.fromCharCode(65+i)+'. '+x+'</button>').join('')+'</div><div id="qFeedback" class="hidden"></div></div>';$$('.option').forEach(b=>b.onclick=()=>{if($('.option.selected'))return;const ok=+b.dataset.answer===q[2];if(ok)quizScore++;b.classList.add('selected');$$('.option').forEach(x=>x.disabled=true);$('#qFeedback').className='feedback '+(ok?'good':'bad');$('#qFeedback').innerHTML=(ok?'答對了！你掌握了這個重要線索。':'答錯了。正確答案是「'+q[1][q[2]]+'」。')+'<br>'+q[3];$('#quizNext').classList.remove('hidden');$('#quizNext').textContent=quizIndex===quiz.length-1?'查看結果':'下一題';$('#quizNext').onclick=()=>{quizIndex++;renderQuiz()}})}
+      function renderSort(){if(sortDone===8){$('#cardBank').innerHTML='<p class="small">8 張卡片都已完成分類。</p>';$('#sortNext').classList.remove('hidden');return}$('#sortCount').textContent='已分類 '+sortDone+' / 8';$('#cardBank').innerHTML=cards.map((c,i)=>sortDoneIds.has(i)?'':'<div class="card" draggable="true" data-i="'+i+'">'+c[0]+'</div>').join('');$('#zones').innerHTML=Object.entries(zoneNames).map(([k,v])=>'<div class="zone" data-zone="'+k+'"><h3>'+k+'. '+v+'</h3>'+placed[k].map(t=>'<div class="placed">'+t+'</div>').join('')+'</div>').join('');$$('.card').forEach(c=>{c.addEventListener('dragstart',e=>{selectedCard=+c.dataset.i;e.dataTransfer.setData('text/plain',c.dataset.i)});c.onclick=()=>{selectedCard=+c.dataset.i;$$('.card').forEach(x=>x.classList.remove('selected'));c.classList.add('selected');$('#sortFeedback').classList.add('hidden')}});$$('.zone').forEach(z=>{z.addEventListener('dragover',e=>{e.preventDefault();z.classList.add('over')});z.addEventListener('dragleave',()=>z.classList.remove('over'));z.addEventListener('drop',e=>{e.preventDefault();const i=+(e.dataTransfer.getData('text/plain')||selectedCard);place(i,z.dataset.zone);});z.onclick=()=>{if(selectedCard!==null)place(selectedCard,z.dataset.zone)}})}
+      let placed={A:[],B:[],C:[],D:[]},sortDoneIds=new Set();
+      $('#sortNext').onclick=()=>go('scenario');
+      function place(i,z){if(i===null||i===undefined||sortDoneIds.has(i))return;const right=cards[i][1]===z;$('#sortFeedback').className='feedback '+(right?'good':'bad');$('#sortFeedback').textContent=right?'分類正確！':'再想想看：這張卡片和哪一類概念最直接相關？';if(right){sortDoneIds.add(i);placed[z].push(cards[i][0]);sortDone++;selectedCard=null;renderSort()}}
+      function renderScenario(){if(scenarioIndex>=3){$('#scenarioArea').innerHTML='<div class="question"><h3>三個情境完成</h3><p class="score">你的閱讀視角已從「看見」走向「思考」。</p><p>小說不只描寫一個人的失敗，也讓我們看見制度、階級與群體冷漠如何交織。</p><p class="quote">如果孔乙己生活在現代社會，他還可能遭遇類似的處境嗎？</p><textarea class="reflection" placeholder="寫下你的想法（不記名，只暫存在目前畫面）"></textarea></div>';$('#scenarioNext').classList.remove('hidden');$('#scenarioNext').textContent='完成活動';$('#scenarioNext').onclick=()=>{go('finish');$('#finalScore').textContent='第一關得分：'+quizScore+' / 5；第二關：8 / 8 張分類完成';};return}const s=scenarios[scenarioIndex];$('#scenarioCount').textContent='情境 '+(scenarioIndex+1)+' / 3';$('#scenarioNext').classList.add('hidden');$('#scenarioArea').innerHTML='<div class="question"><h3>'+s[0]+'</h3><p>'+s[1]+'</p><div class="options">'+s[2].map((x,i)=>'<button class="option" data-choice="'+i+'">'+String.fromCharCode(65+i)+'. '+x+'</button>').join('')+'</div><div id="sFeedback" class="choice-result"></div></div>';$$('[data-choice]').forEach(b=>b.onclick=()=>{if($('.option.selected'))return;b.classList.add('selected');$$('[data-choice]').forEach(x=>x.disabled=true);$('#sFeedback').className='feedback '+(+b.dataset.choice===2?'good':'');$('#sFeedback').innerHTML='<b>你的選擇：</b>'+s[2][+b.dataset.choice]+'<br>'+s[3]+'<br><span class="small">文本連結：'+s[4]+'</span>';$('#scenarioNext').classList.remove('hidden');$('#scenarioNext').textContent=scenarioIndex===2?'查看總結':'下一題';$('#scenarioNext').onclick=()=>{scenarioIndex++;renderScenario()}})}
+      $('#restart').onclick=()=>{quizIndex=0;quizScore=0;sortDone=0;selectedCard=null;placed={A:[],B:[],C:[],D:[]};sortDoneIds=new Set();scenarioIndex=0;$('#reflection').value='';go('home')};
+    })();
+  </script>
+</body>
+</html>
+
